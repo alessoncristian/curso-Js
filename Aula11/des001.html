@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de nascionalidade</title>
+    <style>
+        body {
+            background-color: aqua;
+            font: normal 18pt Arial;
+        }
+        input#bot{
+            background-color: rgb(94, 94, 230);
+            width: 100px;
+            height: 30px;
+            border-radius: 50%;
+        }
+        input#txtnas{
+            background-color: white;
+            width: 150px;
+            height: 24px;
+            text-align: center;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Você é Brasileiro?
+    </h1>
+    Qual é seu país? <input type="text" name="txtnas" id="txtnas">
+    <input type="button" value="Verificar" id="bot" onclick="calcular()">
+    <div id="res"></div>
+    <script>
+        function calcular() {
+            var txtn = document.querySelector('input#txtnas')
+            var res = document.querySelector('div#res')
+            var país = String(txtn.value)
+            res.innerHTML = `<p>Seu país é <strong>${país}!</strong></p>`
+            if (país == 'Brasil') {
+                res.innerHTML += `<p>Sim, você é <strong>Brasileiro!</strong></p>`
+            }
+            else {
+                res.innerHTML += `<p>Não, você não é <strong>Brasileiro!</strong></p>`
+            }
+        }
+    </script>
+</body>
+</html>

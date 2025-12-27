@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            background-color: aqua;
+        }       
+        
+    </style>
+</head>
+<body>
+    
+    <script>
+        var nome = window.prompt('Olá, qual é o seu nome?')
+        var profissao = window.prompt('Qual é a sua profissão?')
+        var idade = window.prompt('Quantos anos voce tem?')
+        var salario = Number(window.prompt('Qual é o seu salario?'))
+        
+        document.write(`Seu nome é <strong>${nome}</strong><br/>`)
+        document.write(`Voce é <strong>${profissao}</strong><br/>`)
+        document.write(`Voce tem <strong>${idade}</strong><br/>`)
+        document.write(`O seu salario é <strong>${salario.toLocaleString('pt-br', {style: 'currency', currency: 'BRL'})}</strong><br/>`) 
+        document.write(`O seu nome tem <strong>${nome.length}</strong> letras`)
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apps dia dia</title>
+    <style>
+        body {
+            background-color: rgb(216, 216, 215);
+            color: black;
+            font: normal 14pt Arial;
+        }
+        h1 {
+            background-color: black;
+            color: white;
+            width: 750px;
+        }
+        .uber {
+            background-color: green;
+            width: 100px;
+            height: 50px;
+            line-height: 50px;
+            text-align: center;
+            display: flex;
+            gap: 15px;
+            }
+            div#ifood {
+                background-color: red;
+                color: white;
+                width: 100px;
+                height: 50px;
+                line-height: 50px;
+                text-align: center;
+                margin-top: 5px;
+            }
+            div#lalamove {
+                background-color: rgba(255, 68, 0, 0.849);
+                width: 100px;
+                height: 50px;
+                line-height: 50px;
+                text-align: center;
+                margin-top: 5px;
+            }
+            div#loggi {
+                background-color: blue;
+                color: white;
+                width: 100px;
+                height: 50px;
+                line-height: 50px;
+                text-align: center;
+                margin-top: 5px;
+            }
+            div#total {
+                background-color: rgba(255, 255, 255, 0.897);
+                width: 130px;
+                height: 50px;
+                line-height: 50px;
+                text-align: center;
+                margin-top: 5px;
+            }
+            input {
+                width: 100px;
+                height: 50px;
+            }
+
+
+    </style>
+
+</head>
+<body>
+    <h1>Receitas e Despesas Rodando com Apps</h1>
+    <div class="uber">Uber<div><input type="text" name="uber"></div></div>
+    <div id="ifood">Ifood</div>
+    <input type="text" name="ifood">
+    <div id="lalamove">Lalamove</div>
+    <input type="text" name="lalamove">
+    <div id="loggi">Loggi</div>
+    <input type="text" name="loggi">
+    <div id="total">Ganhos totais</div>
+    <script>
+        var ub = window.document.getElementsByName(uber)
+        var ifo = window.document.getElementsByName(ifood)
+        var la = window.document.getElementsByName(lalamove)
+        var lo = window.document.getElementsByName(loggi)
+
+    </script>
+</body>
+</html>
